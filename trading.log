@@ -1,0 +1,30 @@
+2026-02-03 11:10:46,433 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:10:47,247 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:10:47,248 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:20:11,901 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:20:13,262 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:20:13,263 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:32:13,985 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:32:15,257 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:32:15,258 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:35:01,862 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:35:02,946 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:35:02,947 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:59:20,357 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:59:21,436 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:59:21,437 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:59:48,813 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 11:59:49,929 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 11:59:49,929 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:07:51,353 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 12:07:52,360 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:07:52,361 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:19:21,842 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 12:19:22,874 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:19:22,875 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:26:33,044 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 12:26:33,045 - TradingBot - ERROR - API error: 'Client' object has no attribute 'new_order'
+2026-02-03 12:26:33,046 - TradingBot - ERROR - Failure: 'Client' object has no attribute 'new_order'
+2026-02-03 12:29:02,080 - TradingBot - INFO - Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 12:29:04,159 - TradingBot - ERROR - API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-03 12:29:04,160 - TradingBot - ERROR - Failure: APIError(code=-2015): Invalid API-key, IP, or permissions for action
